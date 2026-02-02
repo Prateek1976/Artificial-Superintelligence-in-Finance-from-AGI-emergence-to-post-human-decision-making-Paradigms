@@ -1,0 +1,2 @@
+# Artificial-Superintelligence-in-Finance-from-AGI-emergence-to-post-human-decision-making-Paradigms
+ASI trading models reveal a Regularization Paradox: increasing model complexity worsens performance due to market noise. Using 484 days of S&amp;P 500 data, Transformers outperform ASI-scale MoE models. Weak-to-Strong supervision stabilizes overfit models, acting as essential regularization beyond a financial fragility threshold.
